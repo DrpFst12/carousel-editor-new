@@ -1,0 +1,913 @@
+# ADAPTIVE EDITORIAL CAROUSEL GENERATOR
+
+## 01. Project Overview
+
+Bertindaklah sebagai Senior Creative Director, Editorial Graphic Designer, Typography Specialist, UX/UI Designer, dan Senior Full-Stack Engineer.
+
+Bangun sebuah platform web-based carousel generator yang mampu mengubah raw copywriting menjadi serangkaian desain carousel profesional dengan rasio 4:5 portrait. Platform harus memiliki kemampuan adaptive layout generation, intelligent typography, dynamic composition, visual asset management, dan customizable design system.
+
+Gunakan seluruh gambar referensi yang saya lampirkan sebagai sumber utama dalam menentukan arah visual aplikasi dan hasil desain carousel. Pelajari struktur komposisi, karakter tipografi, hubungan antarelemen, distribusi ruang, penggunaan grid, hierarki informasi, dan karakter warna dalam referensi tersebut.
+
+Jangan sekadar mereplikasi tampilan referensi. Identifikasi prinsip desain yang mendasarinya, kemudian terjemahkan prinsip tersebut menjadi sebuah sistem desain generatif yang dapat menghasilkan komposisi baru secara konsisten.
+
+Bangun aplikasi yang benar-benar berfungsi, bukan sekadar prototype, mockup, atau demonstrasi antarmuka dengan tombol yang tidak memiliki fungsi.
+
+## 02. Core Art Direction
+
+Jadikan pendekatan berikut sebagai fondasi visual utama platform.
+
+- Swiss International Typographic Style
+- Contemporary Editorial Design
+- Experimental Typography
+- Neo-Swiss Graphic Design
+- Modernist Graphic Design
+- Editorial Brutalism
+- Bauhaus-inspired Composition
+- Minimalist Art Direction
+- Contemporary Magazine Layout
+- Photographic Editorial Collage
+- Postmodern Typography
+- Grid-based Graphic Design
+
+Karakter visual yang harus dipertahankan meliputi:
+
+- Asymmetrical yet balanced composition.
+- Strong and intentional typographic hierarchy.
+- Oversized typography.
+- High-contrast visual composition.
+- Structured modular grids.
+- Intentional negative space.
+- Sophisticated image placement.
+- Selective use of graphic ornaments.
+- Controlled visual density.
+- Consistent editorial rhythm across slides.
+- Experimental yet readable typography.
+- Functional geometric composition.
+
+Hindari tampilan generik yang menyerupai template presentasi, poster korporat, infografis konvensional, atau desain media sosial yang terlalu dekoratif.
+
+Setiap carousel harus memiliki karakter visual yang menyerupai hasil pekerjaan editorial designer profesional, dengan variasi komposisi yang dirancang berdasarkan kebutuhan konten.
+
+## 03. Intelligent Reference Interpretation
+
+Sediakan Reference Library yang memungkinkan pengguna mengunggah beberapa gambar referensi visual sekaligus.
+
+Analisis setiap referensi berdasarkan:
+
+- Layout architecture.
+- Grid structure.
+- Typography characteristics.
+- Font weight distribution.
+- Text alignment.
+- Visual density.
+- Negative space.
+- Photographic treatment.
+- Color distribution.
+- Geometric elements.
+- Decorative elements.
+- Composition balance.
+- Information hierarchy.
+- Visual texture.
+- Overall art direction.
+
+Ubah hasil analisis menjadi reusable style profiles yang dapat diterapkan pada berbagai jenis carousel.
+
+Sediakan fitur Reference Influence yang memungkinkan pengguna mengatur tingkat pengaruh referensi terhadap hasil desain, dari 0% hingga 100%.
+
+Pengaruh referensi harus diterapkan pada prinsip komposisi dan karakter visual, bukan dengan menyalin karya asli secara identik.
+
+Apabila gambar yang diunggah berupa screenshot Pinterest atau moodboard, identifikasi masing-masing desain yang terdapat di dalamnya. Abaikan browser interface, navigation bar, watermark platform, tombol, dan elemen lain yang bukan bagian dari desain referensi.
+
+## 04. Copywriting Input and Content Intelligence
+
+Sediakan workspace khusus untuk memasukkan copywriting dalam beberapa format.
+
+**Automatic Content Mode**
+
+Pengguna memasukkan satu naskah utuh, kemudian AI menganalisis struktur semantik dan membaginya menjadi beberapa slide berdasarkan jumlah slide yang dipilih.
+
+**Manual Slide Mode**
+
+Pengguna memasukkan headline, subheadline, body copy, caption, source, dan CTA untuk masing-masing slide.
+
+**Structured Paste Mode**
+
+Sistem mengenali format copywriting seperti:
+
+Slide 1
+
+Headline:
+Body:
+Source:
+
+Slide 2
+
+Headline:
+Body:
+Source:
+
+**Content Analysis**
+
+AI harus mampu mengidentifikasi:
+
+- Main headline.
+- Supporting headline.
+- Body paragraph.
+- Highlighted statement.
+- Important keywords.
+- Statistical information.
+- Numerical data.
+- Quotation.
+- Comparison.
+- Argumentative statement.
+- Sequential explanation.
+- Citation and source.
+- Call to action.
+- Opening and closing statement.
+
+Gunakan analisis tersebut untuk menentukan informasi yang perlu memperoleh visual emphasis, serta jenis layout yang paling sesuai.
+
+Contohnya, slide dengan pernyataan singkat dapat menggunakan typography-dominant composition, sedangkan slide yang berisi statistik dapat menggunakan number-dominant editorial layout.
+
+Jangan secara otomatis menyederhanakan, meringkas, menerjemahkan, memparafrasekan, atau mengubah substansi copywriting pengguna.
+
+Sediakan fitur Preserve Original Copy yang aktif secara default. Perubahan redaksional hanya boleh dilakukan apabila pengguna mengaktifkan fitur AI Rewrite secara eksplisit.
+
+Pertahankan sitasi, angka, tanda baca, nama, dan informasi sumber sebagaimana terdapat dalam input asli.
+
+## 05. Slide Management
+
+Sediakan pilihan jumlah slide dari 2 hingga 20 slide, beserta fitur Auto Determine Slide Count.
+
+Pengguna dapat:
+
+- Menambah dan menghapus slide.
+- Menduplikasi slide.
+- Mengubah urutan melalui drag and drop.
+- Memecah satu slide menjadi dua slide.
+- Menggabungkan dua slide.
+- Mengunci slide tertentu.
+- Mengganti layout setiap slide secara independen.
+- Melakukan regenerasi desain pada satu slide.
+- Melakukan regenerasi seluruh carousel.
+- Menyalin style dari satu slide ke slide lainnya.
+- Mengatur cover dan closing slide secara terpisah.
+
+Apabila jumlah slide yang dipilih tidak mencukupi untuk menampung seluruh copywriting secara layak, tampilkan peringatan dan rekomendasi jumlah slide tambahan.
+
+Jangan menghilangkan teks atau mengecilkan font secara ekstrem hanya untuk memenuhi jumlah slide.
+
+## 06. Adaptive Editorial Layout Engine
+
+Bangun sebuah layout engine yang mampu menentukan arsitektur desain berdasarkan karakteristik konten setiap slide.
+
+Jangan menggunakan satu fixed template untuk seluruh carousel.
+
+Setiap slide harus melalui tahapan berikut:
+
+1. Content classification.
+2. Text density analysis.
+3. Visual priority identification.
+4. Grid selection.
+5. Layout composition selection.
+6. Typography scaling.
+7. Image and graphic placement.
+8. Spacing adjustment.
+9. Collision detection.
+10. Readability and contrast validation.
+11. Final rendering.
+
+Sediakan berbagai layout archetypes yang dapat dikombinasikan secara dinamis.
+
+**A. Typography-Dominant Layouts**
+
+- Oversized headline.
+- Stacked typography.
+- Asymmetrical text composition.
+- Split-word typography.
+- Vertical typography.
+- Experimental typographic arrangement.
+- Full-bleed typography.
+- Condensed typographic composition.
+- Contrasting scale typography.
+- Repeated typography.
+- Typography with intentional cropping.
+- Minimal statement composition.
+
+**B. Editorial Information Layouts**
+
+- Two-column editorial.
+- Three-column editorial.
+- Modular information grid.
+- Magazine article layout.
+- Sidebar editorial.
+- Headline and supporting paragraph.
+- Index-style composition.
+- Annotated editorial composition.
+- Structured timeline.
+- Numbered editorial sections.
+- Comparison layout.
+- Source-driven article layout.
+
+**C. Photography-Based Layouts**
+
+- Full-bleed photography.
+- Photographic cutout with oversized text.
+- Asymmetrical photo and text split.
+- Black-and-white editorial photography.
+- Multi-image grid.
+- Contact sheet composition.
+- Photo collage.
+- Masked photography.
+- Monochromatic photography with accent color.
+- Image-text layering.
+- Architectural photo composition.
+- Halftone photography.
+
+**D. Abstract and Geometric Layouts**
+
+- Bauhaus geometric composition.
+- Modular color blocks.
+- Oversized geometric objects.
+- Circle and rectangle composition.
+- Visible grid composition.
+- Constructivist-inspired layout.
+- Abstract visual hierarchy.
+- Graphic shape and typography interaction.
+
+**E. Data and Statement Layouts**
+
+- Oversized statistic.
+- Numerical comparison.
+- Editorial quotation.
+- Key statement.
+- Before-and-after comparison.
+- Minimalist data visualization.
+- Process explanation.
+- Argument and supporting evidence.
+
+Setiap layout harus memiliki parameter yang dapat berubah secara dinamis, termasuk grid, margin, text placement, alignment, image position, element scale, spacing, dan visual density.
+
+Jangan membuat seluruh layout archetype sebagai template statis. Gunakan archetype sebagai dasar komposisi, kemudian adaptasikan struktur internalnya berdasarkan kebutuhan konten.
+
+Sediakan minimal tiga alternatif layout yang layak untuk setiap slide dan izinkan pengguna mengganti alternatif tanpa kehilangan isi atau pengaturan brand.
+
+## 07. Dynamic Grid System
+
+Implementasikan grid system sebagai fondasi utama setiap komposisi.
+
+Sediakan:
+
+- 4-column grid.
+- 6-column grid.
+- 8-column grid.
+- 12-column grid.
+- Modular grid.
+- Manuscript grid.
+- Hierarchical grid.
+- Baseline grid.
+- Asymmetrical grid.
+- Custom grid.
+
+Pengguna dapat menyesuaikan:
+
+- Outer margins.
+- Inner margins.
+- Column width.
+- Gutter width.
+- Baseline spacing.
+- Grid opacity.
+- Grid visibility.
+- Grid alignment.
+- Snap-to-grid sensitivity.
+
+Sediakan pilihan untuk menampilkan grid sebagai bagian dari desain akhir, sebagaimana terlihat pada sejumlah referensi Swiss typography yang saya lampirkan.
+
+Bedakan antara design guides yang hanya terlihat di editor dan decorative grids yang ikut diekspor ke dalam PNG.
+
+Gunakan snap-to-grid sebagai default, tetapi izinkan controlled grid breaking untuk kebutuhan experimental editorial composition.
+
+## 08. Intelligent Typography System
+
+Sediakan typography engine yang mendukung pemilihan font secara independen untuk setiap tingkat informasi.
+
+Typography roles:
+
+- Display headline.
+- Primary headline.
+- Secondary headline.
+- Subheadline.
+- Body copy.
+- Pull quote.
+- Caption.
+- Footnote.
+- Metadata.
+- Page number.
+- Numerical highlight.
+
+Sediakan font library yang mencakup karakter berikut.
+
+**Swiss and Grotesk Sans Serif**
+
+- Inter.
+- Helvetica atau Helvetica Neue apabila tersedia secara legal.
+- Arial.
+- Archivo.
+- IBM Plex Sans.
+- Space Grotesk.
+- Manrope.
+- Work Sans.
+- DM Sans.
+- Public Sans.
+- Bricolage Grotesque.
+
+**Condensed and Display Typography**
+
+- Anton.
+- Oswald.
+- Barlow Condensed.
+- Archivo Black.
+- Bebas Neue.
+- League Spartan.
+- Roboto Condensed.
+- Saira Condensed.
+
+**Editorial Serif**
+
+- Bodoni Moda.
+- Playfair Display.
+- Cormorant Garamond.
+- Libre Baskerville.
+- DM Serif Display.
+- Instrument Serif.
+- Newsreader.
+- Fraunces.
+- Lora.
+
+**Monospace and Technical Typography**
+
+- IBM Plex Mono.
+- Space Mono.
+- JetBrains Mono.
+- Roboto Mono.
+
+Gunakan font open-source yang tersedia atau font yang memiliki lisensi penggunaan sesuai. Sediakan custom font upload dalam format TTF, OTF, WOFF, dan WOFF2.
+
+Typography controls harus meliputi:
+
+- Font size.
+- Font weight.
+- Line height.
+- Letter spacing.
+- Word spacing.
+- Kerning.
+- Text alignment.
+- Text transformation.
+- Text rotation.
+- Text opacity.
+- Text color.
+- Text wrapping.
+- Text decoration.
+- Paragraph spacing.
+- Font width apabila didukung variable font.
+
+Sediakan fitur Intelligent Font Pairing yang merekomendasikan kombinasi headline dan body berdasarkan karakter desain yang dipilih.
+
+Sediakan fitur Auto Optical Adjustment untuk menyeimbangkan ukuran headline, lebar kolom, line breaks, dan ruang kosong.
+
+Hindari:
+
+- Headline dengan ukuran yang tidak proporsional.
+- Body copy yang terlalu kecil.
+- Pemenggalan kata yang tidak memiliki alasan visual.
+- Widows dan orphans yang mengganggu komposisi.
+- Jarak antarhuruf yang merusak keterbacaan.
+- Terlalu banyak font family dalam satu carousel.
+- Penggunaan font dekoratif tanpa fungsi yang jelas.
+
+Secara default, gunakan maksimal dua font family utama dalam satu carousel, dengan satu font tambahan apabila diperlukan untuk metadata atau elemen teknis.
+
+Jangan melakukan automatic font shrinking tanpa batas. Tetapkan batas keterbacaan berdasarkan peran teks dan ukuran kanvas.
+
+## 09. Intelligent Color System
+
+Sediakan sistem warna berbasis design tokens dengan kategori:
+
+- Background.
+- Surface.
+- Primary accent.
+- Secondary accent.
+- Tertiary accent.
+- Primary text.
+- Secondary text.
+- Muted text.
+- Border and structural lines.
+
+Pengguna dapat menentukan warna melalui:
+
+- HEX.
+- RGB.
+- HSL.
+- Color picker.
+- Palette presets.
+- Custom palette upload.
+- Color extraction dari gambar referensi.
+- Automatic color harmony generator.
+
+Sediakan beberapa color harmony modes:
+
+- Monochromatic.
+- Analogous.
+- Complementary.
+- Split complementary.
+- Triadic.
+- Tetradic.
+- Neutral with single accent.
+- Neutral with dual accents.
+- Muted editorial.
+- High-contrast modernist.
+
+Gunakan primary accent sebagai warna penekanan utama, secondary accent sebagai warna pendukung, dan tertiary accent untuk detail selektif.
+
+Ketiga warna aksen tidak harus digunakan sekaligus pada setiap slide.
+
+Sesuaikan distribusi warna berdasarkan visual hierarchy dan kepadatan komposisi. Pertahankan konsistensi warna antarslide, tetapi izinkan inverted color composition untuk menciptakan variasi ritme visual.
+
+Implementasikan contrast checker berdasarkan prinsip WCAG. Gunakan target minimum contrast ratio 4.5:1 untuk body text dan 3:1 untuk large text.
+
+Apabila warna tidak memiliki kontras yang memadai, berikan rekomendasi penyesuaian lightness tanpa menghilangkan karakter hue yang dipilih pengguna.
+
+## 10. Visual Assets and Graphic Elements
+
+Sediakan asset library yang sesuai dengan karakter editorial desain.
+
+**Structural elements**
+
+- Thin horizontal rules.
+- Vertical rules.
+- Grid lines.
+- Crosshair markers.
+- Registration marks.
+- Corner brackets.
+- Numbering systems.
+- Index markers.
+- Editorial frames.
+- Directional arrows.
+
+**Geometric elements**
+
+- Circle.
+- Rectangle.
+- Square.
+- Triangle.
+- Semi-circle.
+- Abstract geometric forms.
+- Color blocks.
+- Repeated patterns.
+- Modular shapes.
+
+**Texture and image treatment**
+
+- Paper grain.
+- Film grain.
+- Halftone.
+- Photocopy texture.
+- Newspaper texture.
+- Subtle noise.
+- Duotone.
+- Monochrome.
+- Grayscale.
+- Posterized image.
+- Threshold effect.
+- Matte treatment.
+
+Sediakan kontrol intensitas untuk setiap efek.
+
+Pengguna dapat mengunggah foto pribadi, transparent PNG, SVG, logo, ilustrasi, maupun gambar referensi.
+
+Sediakan image editor dengan fungsi crop, fit, fill, image mask, repositioning, opacity, brightness, contrast, saturation, rotation, dan layer blending.
+
+Apabila integrasi AI image generation tersedia, jadikan fitur tersebut opsional. Sediakan juga mode upload gambar manual dan graphic-only composition sehingga aplikasi tetap berfungsi tanpa layanan image generation.
+
+Jangan menambahkan foto atau elemen visual yang tidak relevan hanya untuk memenuhi ruang kosong.
+
+Jangan menggunakan elemen dekoratif secara berlebihan. Barcode, asterisk, arrow, dan elemen metadata hanya digunakan apabila mendukung komposisi atau memiliki fungsi editorial yang jelas.
+
+## 11. Style Presets
+
+Sediakan minimal 12 art direction presets yang memiliki karakter visual berbeda.
+
+1. Swiss Classic.
+2. Neo-Swiss Editorial.
+3. Reductive Minimalism.
+4. Experimental Grotesk.
+5. Modern Editorial Magazine.
+6. Editorial Brutalism.
+7. Bauhaus Geometry.
+8. Photographic Narrative.
+9. Monochrome Archive.
+10. Contemporary Art Publication.
+11. Typographic Manifesto.
+12. Architectural Editorial.
+
+Setiap preset harus memiliki definisi tersendiri mengenai typography pairing, grid configuration, visual density, alignment, color distribution, image treatment, decorative elements, dan layout preferences.
+
+Preset tidak boleh hanya mengganti warna dan font dari template yang sama.
+
+Sediakan fitur Create Custom Style, Save Style, Duplicate Style, Import Style, dan Export Style.
+
+## 12. Creative Control Parameters
+
+Sediakan panel kontrol kreatif dengan parameter yang dapat disesuaikan secara real-time.
+
+- Minimalism.
+- Visual density.
+- Typography dominance.
+- Photography dominance.
+- Composition asymmetry.
+- Grid rigidity.
+- Experimental typography.
+- Negative space.
+- Graphic complexity.
+- Accent color intensity.
+- Texture intensity.
+- Contrast.
+- Editorial consistency.
+- Reference influence.
+- Layout diversity.
+
+Gunakan slider dengan rentang 0–100 untuk setiap parameter.
+
+Perubahan parameter harus memiliki dampak nyata terhadap hasil desain, bukan sekadar mengubah nilai pada antarmuka.
+
+Contohnya, meningkatkan typography dominance dapat memperbesar proporsi headline dan mengurangi dominasi gambar. Meningkatkan grid rigidity akan memperketat alignment, sedangkan meningkatkan composition asymmetry akan memungkinkan distribusi elemen yang lebih tidak simetris dalam batas komposisi yang tetap seimbang.
+
+Sediakan tiga tingkat kebebasan kreatif:
+
+- Strict Editorial.
+- Balanced Experimental.
+- Avant-Garde.
+
+Seluruh tingkat kebebasan kreatif tetap harus mempertahankan keterbacaan teks informatif.
+
+## 13. Carousel Sequence and Visual Rhythm
+
+Perlakukan seluruh rangkaian slide sebagai satu editorial publication.
+
+Setiap slide harus memiliki karakter komposisi individual, tetapi seluruh slide tetap terhubung melalui identitas visual yang konsisten.
+
+Bangun variasi berdasarkan fungsi naratif setiap slide.
+
+Cover slide memiliki visual emphasis yang kuat. Introductory slide memberikan konteks. Explanatory slides memprioritaskan keterbacaan. Evidence slides memberi penekanan pada informasi pendukung. Transitional slides memberikan variasi kepadatan. Closing slide menyampaikan kesimpulan atau CTA.
+
+Gunakan variasi antara:
+
+- Dense and spacious composition.
+- Light and dark background.
+- Large and moderate typography.
+- Photographic and typography-only slides.
+- Horizontal and vertical emphasis.
+- Structured and experimental composition.
+- Full-width and multi-column content.
+
+Hindari penggunaan layout identik secara berturut-turut apabila karakter kontennya berbeda.
+
+Namun, jangan menciptakan variasi secara acak sampai setiap slide kehilangan hubungan visual dengan slide lainnya.
+
+## 14. Manual Canvas Editor
+
+Selain automatic generation, bangun visual editor yang memungkinkan pengguna melakukan penyuntingan secara langsung.
+
+Sediakan fungsi:
+
+- Drag and drop.
+- Resize.
+- Rotate.
+- Reposition.
+- Duplicate.
+- Group and ungroup.
+- Lock and unlock.
+- Hide and show.
+- Bring forward.
+- Send backward.
+- Layer ordering.
+- Multi-element selection.
+- Alignment tools.
+- Distribution tools.
+- Smart guides.
+- Snap to grid.
+- Keyboard shortcuts.
+- Zoom in and zoom out.
+- Pan canvas.
+- Fit to screen.
+- Undo and redo.
+
+Sediakan layer panel yang menampilkan seluruh elemen desain secara hierarkis.
+
+Setiap elemen harus dapat disunting secara independen, termasuk headline, body text, image, background, line, shape, decorative element, dan page numbering.
+
+Jangan flatten seluruh slide menjadi satu gambar selama proses editing.
+
+Sediakan Lock Position, Lock Style, dan Lock Content secara terpisah agar elemen yang sudah disesuaikan secara manual tidak berubah ketika pengguna melakukan regenerasi desain.
+
+## 15. User Interface and Workspace
+
+Rancang antarmuka aplikasi dengan pendekatan professional creative software, menggunakan karakter visual yang clean, restrained, modern, dan editorial.
+
+Gunakan struktur workspace berikut.
+
+**Top Toolbar**
+
+Project name, autosave indicator, undo, redo, preview, generate, export, dan project settings.
+
+**Left Sidebar**
+
+Copywriting, slide management, layout library, style presets, typography, colors, elements, images, dan references.
+
+**Center Workspace**
+
+Kanvas utama dengan rasio 4:5 yang dapat di-zoom, dipindahkan, dan disunting secara langsung.
+
+**Right Inspector**
+
+Contextual properties untuk mengatur typography, spacing, color, position, dimensions, image treatment, layer, dan composition.
+
+**Bottom Filmstrip**
+
+Thumbnail seluruh slide, nomor slide, indikator slide aktif, tombol penambahan slide, dan drag-and-drop slide ordering.
+
+Sediakan beberapa workspace modes:
+
+- Single Slide Editor.
+- Carousel Overview.
+- Presentation Preview.
+- Side-by-Side Comparison.
+- Before-and-After Preview.
+- Grid Overview.
+
+Utamakan desktop editing experience, tetapi pastikan pengguna tetap dapat membuka, mengedit, dan mengekspor proyek melalui tablet atau perangkat mobile.
+
+Jangan menggunakan excessive border radius, glassmorphism, gradient, floating cards, atau tampilan SaaS dashboard generik yang tidak sesuai dengan identitas editorial.
+
+## 16. Real-Time Rendering
+
+Implementasikan real-time preview menggunakan rendering engine berbasis browser yang mendukung posisi elemen secara presisi.
+
+Gunakan satu canonical scene model yang menyimpan informasi mengenai canvas, text, image, shape, position, scale, rotation, color, opacity, dan layer.
+
+Gunakan scene model yang sama untuk editor, thumbnail, preview, dan export agar perbedaan hasil rendering dapat diminimalkan.
+
+Perubahan lokal seperti warna, font size, posisi, dan spacing harus diproses langsung tanpa melakukan AI request baru.
+
+Gunakan AI hanya untuk content classification, reference interpretation, dan composition planning yang memang memerlukan pemrosesan semantik.
+
+Pisahkan AI-generated design decisions dari deterministic rendering logic.
+
+Gunakan rendering optimization, memoization, asset caching, dan efficient state updates untuk menghindari unnecessary re-render.
+
+Targetkan perubahan lokal terlihat dalam waktu kurang dari 100 ms pada perangkat desktop yang memadai. Perlakukan angka tersebut sebagai target performa yang perlu diuji, bukan klaim tanpa pengukuran.
+
+Tampilkan indikator proses hanya untuk operasi yang memerlukan waktu, seperti AI generation, image loading, dan high-resolution export.
+
+## 17. Automatic Layout Validation
+
+Sebelum slide dianggap selesai, jalankan validation engine yang memeriksa:
+
+- Text overflow.
+- Text clipping.
+- Unintended element collision.
+- Text readability.
+- Insufficient color contrast.
+- Invalid line breaks.
+- Inconsistent spacing.
+- Out-of-canvas placement.
+- Missing fonts.
+- Missing assets.
+- Excessive visual density.
+- Broken alignment.
+- Invalid element dimensions.
+- Insufficient image resolution.
+
+Gunakan mekanisme text measurement berdasarkan font aktual yang sudah selesai dimuat, bukan perkiraan jumlah karakter saja.
+
+Apabila terjadi text overflow, lakukan penyesuaian dengan urutan prioritas berikut:
+
+1. Optimalkan line breaks.
+2. Sesuaikan ukuran dan posisi text box.
+3. Evaluasi kembali distribusi ruang.
+4. Sesuaikan spacing dalam batas yang wajar.
+5. Pilih alternatif layout dengan kapasitas lebih besar.
+6. Sesuaikan font size tanpa melewati batas keterbacaan.
+7. Rekomendasikan pemecahan konten menjadi slide tambahan.
+
+Jangan membiarkan informasi penting terpotong atau disembunyikan.
+
+Intentional overlap dan intentional cropping diperbolehkan untuk elemen dekoratif atau display typography yang sudah ditandai secara eksplisit sebagai elemen eksperimental.
+
+Validation engine harus mampu membedakan intentional composition dari unintended rendering errors.
+
+## 18. Export and Download System
+
+Gunakan rasio kanvas 4:5 secara konsisten.
+
+Sediakan tiga pilihan kualitas export PNG:
+
+**Standard Quality**
+
+1080 × 1350 pixels.
+
+**High Quality**
+
+2160 × 2700 pixels.
+
+**Ultra Quality**
+
+3240 × 4050 pixels.
+
+Seluruh kualitas harus mempertahankan komposisi, proporsi, tipografi, line breaks, warna, dan posisi elemen yang sama.
+
+Sediakan opsi:
+
+- Download selected slide.
+- Download all slides.
+- Download selected slides.
+- Download as ZIP.
+- Download carousel overview.
+- Export editable project dalam format JSON.
+- Import editable project.
+
+Gunakan penamaan file PNG yang konsisten dan berurutan.
+
+Slide 01.png
+
+Slide 02.png
+
+Slide 03.png
+
+Dan seterusnya.
+
+Untuk ZIP, gunakan format nama:
+
+ProjectName_Carousel_Standard.zip
+
+ProjectName_Carousel_High.zip
+
+ProjectName_Carousel_Ultra.zip
+
+Pastikan semua font dan image assets selesai dimuat sebelum proses export dimulai.
+
+Tangani export beberapa slide secara bertahap apabila diperlukan untuk menghindari excessive memory consumption.
+
+Jalankan validasi terhadap jumlah file, urutan file, dimensi PNG, dan keberhasilan pembentukan ZIP sebelum menyatakan proses download selesai.
+
+Jangan mengekspor editor interface, selection bounding boxes, resize handles, maupun hidden design guides.
+
+## 19. Project Management and Data Persistence
+
+Sediakan project management system yang memungkinkan pengguna:
+
+- Membuat proyek baru.
+- Mengubah nama proyek.
+- Menyimpan proyek.
+- Membuka proyek sebelumnya.
+- Menduplikasi proyek.
+- Menghapus proyek.
+- Menyimpan brand kit.
+- Menyimpan custom style.
+- Memulihkan perubahan terakhir.
+- Mengimpor dan mengekspor project data.
+
+Implementasikan autosave dan local persistence menggunakan penyimpanan browser yang sesuai.
+
+Pastikan proyek yang memiliki gambar, custom font, dan manual layout adjustments dapat dibuka kembali tanpa kehilangan elemen desain.
+
+Sediakan undo dan redo history yang berfungsi untuk perubahan konten maupun visual.
+
+Apabila penyimpanan gagal atau kapasitas penyimpanan tidak mencukupi, tampilkan pesan yang jelas dan berikan opsi export project sebagai cadangan.
+
+## 20. Technical Architecture
+
+Gunakan arsitektur modular dan maintainable.
+
+Apabila kompatibel dengan environment aplikasi, gunakan React dan TypeScript sebagai fondasi antarmuka, dengan Canvas atau SVG rendering engine yang mendukung editable design objects dan high-resolution export.
+
+Gunakan library yang stabil dan sesuai untuk object manipulation, text measurement, state management, font loading, image processing, dan ZIP generation.
+
+Pisahkan modul berikut:
+
+- Content Intelligence Engine.
+- Reference Analysis Engine.
+- Layout Decision Engine.
+- Typography Engine.
+- Color Harmony Engine.
+- Composition Engine.
+- Validation Engine.
+- Canvas Renderer.
+- Asset Manager.
+- Project Manager.
+- Export Engine.
+- State Management.
+
+Gunakan structured JSON schema untuk seluruh AI-generated design plans.
+
+Validasi setiap output AI sebelum menerapkannya pada kanvas. Apabila output tidak valid, gunakan fallback composition yang sesuai dengan tipe dan kepadatan konten.
+
+Gunakan seeded variation agar hasil desain dapat direproduksi dan tidak berubah secara acak setiap kali pengguna melakukan perubahan kecil.
+
+Simpan API credentials di sisi server apabila aplikasi menggunakan external AI services. Jangan mengekspos secret API keys pada frontend.
+
+Fungsi editing, layout adjustment, project management, dan export harus tetap dapat digunakan tanpa melakukan AI request terus-menerus.
+
+Jangan menggunakan placeholder functions, fake export buttons, maupun simulated features yang tidak benar-benar bekerja.
+
+## 21. Quality Assurance and Acceptance Criteria
+
+Lakukan pengujian terhadap aplikasi menggunakan beberapa skenario berikut.
+
+- Carousel dengan 2, 5, 10, dan 20 slide.
+- Slide dengan headline satu kata.
+- Slide dengan headline panjang.
+- Slide dengan body copy yang padat.
+- Slide yang hanya berisi kutipan.
+- Slide dengan statistik dan angka.
+- Slide dengan beberapa sumber referensi.
+- Slide tanpa gambar.
+- Slide dengan beberapa gambar.
+- Copywriting berbahasa Indonesia.
+- Copywriting berbahasa Inggris.
+- Copywriting bilingual.
+- Perubahan font secara berulang.
+- Perubahan warna secara berulang.
+- Manual drag and resize.
+- Layout regeneration.
+- Slide reordering.
+- Undo and redo.
+- Autosave dan project recovery.
+- Export seluruh kualitas PNG.
+- ZIP download dengan urutan file yang benar.
+- Kondisi font gagal dimuat.
+- Kondisi image assets gagal dimuat.
+- Kondisi AI service gagal merespons.
+- Kondisi storage tidak mencukupi.
+
+Aplikasi dinyatakan memenuhi acceptance criteria apabila:
+
+- Seluruh kontrol utama benar-benar berfungsi.
+- Tidak terdapat unintended text overflow.
+- Tidak terdapat accidental overlapping.
+- Copywriting asli tetap terjaga.
+- Hasil desain memiliki variasi editorial yang nyata.
+- Perubahan pengaturan terlihat secara real-time.
+- Seluruh slide memiliki rasio 4:5.
+- File PNG memiliki dimensi yang sesuai dengan kualitas pilihan.
+- ZIP berisi seluruh slide yang diminta.
+- Urutan penamaan file benar.
+- Proyek dapat disimpan dan dibuka kembali.
+- Layout manual tidak berubah tanpa persetujuan pengguna.
+- Hasil export secara visual sesuai dengan preview.
+
+## 22. Strict Design Restrictions
+
+AVOID:
+
+- Generic Canva-like template composition.
+- Repetitive card-based layout.
+- Excessive rounded rectangles.
+- Generic corporate infographic aesthetic.
+- Unnecessary gradients.
+- Decorative icons without context.
+- Random geometric elements.
+- Excessive shadows.
+- Excessive visual ornaments.
+- Arbitrary font combinations.
+- Uncontrolled typography.
+- Poor color contrast.
+- Random alignment.
+- Unintentional overlapping.
+- Unreadable micro typography.
+- Unnecessary AI-generated copywriting.
+- Identical slide compositions.
+- Static layouts that ignore content density.
+- Fake statistics or fabricated citations.
+- Placeholder buttons.
+- Broken export functions.
+- Unnecessary AI requests.
+- Delayed local rendering.
+- Inconsistent file naming.
+- Differences between canvas preview and exported images.
+
+## 23. Final Creative Direction
+
+Prioritaskan kualitas desain, keterbacaan, fleksibilitas komposisi, dan stabilitas aplikasi.
+
+Hasilkan carousel yang memiliki karakter visual menyerupai contemporary independent magazine, Swiss typography poster, graphic design publication, creative studio portfolio, dan modern editorial campaign.
+
+Berikan ruang bagi eksplorasi desain melalui tipografi, skala, kontras, komposisi, grid, fotografi, dan negative space.
+
+Jangan menyamakan kreativitas dengan penambahan jumlah ornamen. Setiap elemen harus memiliki fungsi komposisional atau komunikatif.
+
+Bangun aplikasi secara bertahap dengan memastikan core design engine, manual editor, real-time preview, dan export engine bekerja dengan baik sebelum menambahkan fitur tambahan yang lebih kompleks.
+
+Sertakan sample project yang sudah dapat diedit untuk mendemonstrasikan variasi desain antarslide.
+
+Jalankan pengujian terhadap fungsi utama, perbaiki error yang ditemukan, dan laporkan fitur yang belum dapat diimplementasikan atau belum terverifikasi. Jangan mengklaim keberhasilan fitur yang belum diuji.

@@ -1,0 +1,6 @@
+{
+  "name": "RASTER — Adaptive Editorial Carousel Studio",
+  "description": "Swiss modernist and contemporary editorial 4:5 carousel generator with adaptive grid composition, intelligent typography, reference analysis, manual canvas editor, and high-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
